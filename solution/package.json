@@ -1,0 +1,22 @@
+{
+  "name": "windbell-solution",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc && node server.mjs build",
+    "dev": "npm run build && node server.mjs",
+    "test": "npm run build && node tests/rules.mjs && node tests/browser.mjs",
+    "live": "npm run build && node tests/live.mjs",
+    "browser": "playwright-core install chromium",
+    "starter": "node tests/starter.mjs",
+    "licenses": "node tests/licenses.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0",
+    "typescript": "5.8.3"
+  }
+}

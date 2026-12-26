@@ -1,0 +1,32 @@
+[
+  {
+    "action": "load",
+    "expected": {
+      "x": 346,
+      "scene": 1
+    },
+    "actual": {
+      "scene": 1,
+      "x": 346
+    }
+  },
+  {
+    "action": "D until x>=460, Enter",
+    "expected": "x>=460 scene=2",
+    "actual": {
+      "scene": 2,
+      "x": 465
+    }
+  },
+  {
+    "action": "R",
+    "expected": {
+      "x": 346,
+      "scene": 2
+    },
+    "actual": {
+      "scene": 2,
+      "x": 346
+    }
+  }
+]

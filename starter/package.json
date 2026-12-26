@@ -1,0 +1,16 @@
+{
+  "name": "windbell-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc && node server.mjs build",
+    "dev": "npm run build && node server.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}

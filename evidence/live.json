@@ -1,0 +1,2261 @@
+{
+  "clock": "native requestAnimationFrame",
+  "entries": [
+    {
+      "ms": 403,
+      "action": "press",
+      "code": "Enter",
+      "before": {
+        "screen": "title",
+        "stage": 1,
+        "frame": 0,
+        "seed": 15329,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 934,
+          "hp": 80,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 518,
+      "action": "down",
+      "code": "d",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 5,
+        "seed": 15329,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 5,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 934,
+          "hp": 80,
+          "pose": "idle",
+          "age": 5,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 844,
+      "action": "up",
+      "code": "d",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 25,
+        "seed": 15329,
+        "p": {
+          "x": 454,
+          "hp": 100,
+          "pose": "idle",
+          "age": 25,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 934,
+          "hp": 80,
+          "pose": "idle",
+          "age": 25,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 845,
+      "action": "press",
+      "code": "p",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 25,
+        "seed": 15329,
+        "p": {
+          "x": 454,
+          "hp": 100,
+          "pose": "idle",
+          "age": 25,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 934,
+          "hp": 80,
+          "pose": "idle",
+          "age": 25,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 1198,
+      "action": "press",
+      "code": "p",
+      "before": {
+        "screen": "pause",
+        "stage": 1,
+        "frame": 25,
+        "seed": 15329,
+        "p": {
+          "x": 454,
+          "hp": 100,
+          "pose": "idle",
+          "age": 25,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 934,
+          "hp": 80,
+          "pose": "idle",
+          "age": 25,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 1342,
+      "action": "press",
+      "code": "Shift",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 32,
+        "seed": 15329,
+        "p": {
+          "x": 454,
+          "hp": 100,
+          "pose": "idle",
+          "age": 32,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 927.4,
+          "hp": 80,
+          "pose": "idle",
+          "age": 32,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 1875,
+      "action": "press",
+      "code": "r",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 64,
+        "seed": 15329,
+        "p": {
+          "x": 337,
+          "hp": 100,
+          "pose": "idle",
+          "age": 7,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 821.8,
+          "hp": 80,
+          "pose": "idle",
+          "age": 64,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 20,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 5173,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 197,
+        "seed": 2905902267,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 197,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 488.5,
+          "hp": 80,
+          "pose": "kick",
+          "age": 31,
+          "wind": 40,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 5334,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 207,
+        "seed": 2905902267,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 464.5,
+          "hp": 80,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 5444,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 213,
+        "seed": 2905902267,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 466.5,
+          "hp": 80,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 6687,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 288,
+        "seed": 394020005,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "idle",
+          "age": 25,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 513.23,
+          "hp": 63,
+          "pose": "jab",
+          "age": 18,
+          "wind": 27,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 6841,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 297,
+        "seed": 394020005,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 513.23,
+          "hp": 63,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 6974,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 305,
+        "seed": 394020005,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "idle",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 516.85,
+          "hp": 63,
+          "pose": "stun",
+          "age": 2,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 8339,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 387,
+        "seed": 1209845279,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 32,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 538.92,
+          "hp": 46,
+          "pose": "jab",
+          "age": 18,
+          "wind": 27,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 8500,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 396,
+        "seed": 1209845279,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 538.92,
+          "hp": 46,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 3,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 8606,
+      "action": "press",
+      "code": "l",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 403,
+        "seed": 1209845279,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 540.92,
+          "hp": 46,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 3,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 10565,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 520,
+        "seed": 1498027945,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 83,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 535.78,
+          "hp": 22,
+          "pose": "jab",
+          "age": 17,
+          "wind": 27,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 3,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 10725,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 530,
+        "seed": 1498027945,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 535.78,
+          "hp": 22,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 10860,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 538,
+        "seed": 1498027945,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 539.4,
+          "hp": 22,
+          "pose": "stun",
+          "age": 2,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 12206,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 619,
+        "seed": 900891587,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "idle",
+          "age": 31,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 561.47,
+          "hp": 5,
+          "pose": "jab",
+          "age": 17,
+          "wind": 27,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 12393,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 630,
+        "seed": 900891587,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 561.47,
+          "hp": 5,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 12500,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 1,
+        "frame": 636,
+        "seed": 900891587,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 563.47,
+          "hp": 5,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 12790,
+      "action": "press",
+      "code": "Enter",
+      "before": {
+        "screen": "clear",
+        "stage": 1,
+        "frame": 653,
+        "seed": 900891587,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "kick",
+          "age": 15,
+          "wind": 15,
+          "iframes": false
+        },
+        "e": {
+          "x": 571.76,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "−17"
+        ]
+      }
+    },
+    {
+      "ms": 15604,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 168,
+        "seed": 3295471972,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 168,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 490,
+          "hp": 100,
+          "pose": "kick",
+          "age": 26,
+          "wind": 35,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 15765,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 177,
+        "seed": 3295471972,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 466,
+          "hp": 100,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 15874,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 184,
+        "seed": 3295471972,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 468,
+          "hp": 100,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 17256,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 267,
+        "seed": 553004086,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "idle",
+          "age": 33,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 511.23,
+          "hp": 83,
+          "pose": "kick",
+          "age": 26,
+          "wind": 35,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 17413,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 276,
+        "seed": 553004086,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 487.23,
+          "hp": 83,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 17543,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 284,
+        "seed": 553004086,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "idle",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 490.85,
+          "hp": 83,
+          "pose": "stun",
+          "age": 2,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 18899,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 365,
+        "seed": 126271704,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 31,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 536.52,
+          "hp": 66,
+          "pose": "kick",
+          "age": 25,
+          "wind": 35,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 19057,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 375,
+        "seed": 126271704,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 512.52,
+          "hp": 66,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 3,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 19191,
+      "action": "press",
+      "code": "l",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 383,
+        "seed": 126271704,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 516.14,
+          "hp": 66,
+          "pose": "stun",
+          "age": 2,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 3,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 20997,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 491,
+        "seed": 1137907658,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 74,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 536.08,
+          "hp": 42,
+          "pose": "kick",
+          "age": 25,
+          "wind": 35,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 3,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 21156,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 501,
+        "seed": 1137907658,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 512.08,
+          "hp": 42,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 21291,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 509,
+        "seed": 1137907658,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 515.7,
+          "hp": 42,
+          "pose": "stun",
+          "age": 2,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 22638,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 590,
+        "seed": 1147630988,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "idle",
+          "age": 31,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 561.37,
+          "hp": 25,
+          "pose": "kick",
+          "age": 25,
+          "wind": 35,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 22823,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 601,
+        "seed": 1147630988,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 537.37,
+          "hp": 25,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 22932,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 607,
+        "seed": 1147630988,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 539.37,
+          "hp": 25,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 24283,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 689,
+        "seed": 3900379806,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "idle",
+          "age": 32,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 586.6,
+          "hp": 8,
+          "pose": "kick",
+          "age": 26,
+          "wind": 35,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 24447,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 698,
+        "seed": 3900379806,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 562.6,
+          "hp": 8,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 6,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 24554,
+      "action": "press",
+      "code": "l",
+      "before": {
+        "screen": "fight",
+        "stage": 2,
+        "frame": 705,
+        "seed": 3900379806,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 564.6,
+          "hp": 8,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 6,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 24634,
+      "action": "press",
+      "code": "Enter",
+      "before": {
+        "screen": "clear",
+        "stage": 2,
+        "frame": 709,
+        "seed": 3900379806,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "burst",
+          "age": 3,
+          "wind": 3,
+          "iframes": true
+        },
+        "e": {
+          "x": 569.45,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 6,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "震 风",
+          "−24"
+        ]
+      }
+    },
+    {
+      "ms": 27158,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 150,
+        "seed": 3685041677,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 150,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 487.8,
+          "hp": 120,
+          "pose": "kick",
+          "age": 22,
+          "wind": 31,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 0,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 27317,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 160,
+        "seed": 3685041677,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 463.8,
+          "hp": 120,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 27431,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 166,
+        "seed": 3685041677,
+        "p": {
+          "x": 346,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 465.8,
+          "hp": 120,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 28707,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 243,
+        "seed": 711988167,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "idle",
+          "age": 27,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 510.63,
+          "hp": 103,
+          "pose": "kick",
+          "age": 21,
+          "wind": 31,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 1,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 28892,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 254,
+        "seed": 711988167,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 486.63,
+          "hp": 103,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 28999,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 260,
+        "seed": 711988167,
+        "p": {
+          "x": 370,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 488.63,
+          "hp": 103,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 30038,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 323,
+        "seed": 3337665425,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 13,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 538.06,
+          "hp": 86,
+          "pose": "jab",
+          "age": 8,
+          "wind": 18,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 2,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 30223,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 334,
+        "seed": 3337665425,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 538.07,
+          "hp": 86,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 3,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 30329,
+      "action": "press",
+      "code": "l",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 340,
+        "seed": 3337665425,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 540.07,
+          "hp": 86,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 3,
+        "blasts": 0,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 32073,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 445,
+        "seed": 777787371,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 71,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 535.12,
+          "hp": 62,
+          "pose": "kick",
+          "age": 22,
+          "wind": 31,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 3,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 32232,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 454,
+        "seed": 777787371,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "guard",
+          "age": 8,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 511.12,
+          "hp": 62,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 32341,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 461,
+        "seed": 777787371,
+        "p": {
+          "x": 394,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 513.12,
+          "hp": 62,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 33608,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 537,
+        "seed": 1394370389,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "idle",
+          "age": 26,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 562.55,
+          "hp": 45,
+          "pose": "kick",
+          "age": 21,
+          "wind": 31,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 4,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": true,
+        "events": []
+      }
+    },
+    {
+      "ms": 33771,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 547,
+        "seed": 1394370389,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 538.56,
+          "hp": 45,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 6,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 33901,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 555,
+        "seed": 1394370389,
+        "p": {
+          "x": 418,
+          "hp": 100,
+          "pose": "idle",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 542.18,
+          "hp": 45,
+          "pose": "stun",
+          "age": 2,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 34976,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 619,
+        "seed": 2546658383,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "idle",
+          "age": 14,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 585.44,
+          "hp": 28,
+          "pose": "jab",
+          "age": 8,
+          "wind": 18,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 35159,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 630,
+        "seed": 2546658383,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 585.44,
+          "hp": 28,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 6,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 35265,
+      "action": "press",
+      "code": "l",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 636,
+        "seed": 2546658383,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 587.44,
+          "hp": 28,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 3,
+        "parries": 6,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 36769,
+      "action": "down",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 727,
+        "seed": 863669593,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "idle",
+          "age": 57,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 582.5,
+          "hp": 4,
+          "pose": "jab",
+          "age": 8,
+          "wind": 18,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 6,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": []
+      }
+    },
+    {
+      "ms": 36954,
+      "action": "up",
+      "code": "Space",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 738,
+        "seed": 863669593,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "guard",
+          "age": 9,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 582.5,
+          "hp": 4,
+          "pose": "stun",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 7,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 5,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    },
+    {
+      "ms": 37058,
+      "action": "press",
+      "code": "k",
+      "before": {
+        "screen": "fight",
+        "stage": 3,
+        "frame": 744,
+        "seed": 863669593,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "idle",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "e": {
+          "x": 584.5,
+          "hp": 4,
+          "pose": "stun",
+          "age": 1,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 7,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃"
+        ]
+      }
+    }
+  ],
+  "elapsedMs": 37324,
+  "retries": 0,
+  "expected": "won",
+  "actual": {
+    "screen": "won",
+    "stage": 3,
+    "frame": 760,
+    "seed": 863669593,
+    "p": {
+      "x": 466,
+      "hp": 100,
+      "pose": "kick",
+      "age": 15,
+      "wind": 15,
+      "iframes": false
+    },
+    "e": {
+      "x": 592.73,
+      "hp": 0,
+      "pose": "down",
+      "age": 0,
+      "wind": 0,
+      "iframes": false
+    },
+    "bells": 1,
+    "parries": 7,
+    "blasts": 2,
+    "cooldown": 0,
+    "freeze": 0,
+    "armor": false,
+    "events": [
+      "招架  +1 铃",
+      "−17"
+    ]
+  }
+}

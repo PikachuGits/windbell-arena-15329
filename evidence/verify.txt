@@ -1,0 +1,174 @@
+v22.22.3
+10.9.8
+==== starter ====
+
+added 1 package in 170ms
+windbell-starter@1.0.0 ./starter
+└── typescript@5.8.3
+
+
+> windbell-starter@1.0.0 build
+> tsc && node server.mjs build
+
+
+> windbell-starter@1.0.0 dev
+> npm run build && node server.mjs
+
+
+> windbell-starter@1.0.0 build
+> tsc && node server.mjs build
+
+http://127.0.0.1:60704/
+GET / 200
+GET /main.js 200
+==== solution ====
+
+added 2 packages in 197ms
+windbell-solution@1.0.0 ./solution
+├── playwright-core@1.66.0
+└── typescript@5.8.3
+
+
+> windbell-solution@1.0.0 build
+> tsc && node server.mjs build
+
+
+> windbell-solution@1.0.0 dev
+> npm run build && node server.mjs
+
+
+> windbell-solution@1.0.0 build
+> tsc && node server.mjs build
+
+http://127.0.0.1:60709/
+GET / 200
+GET /main.js 200
+
+> windbell-solution@1.0.0 licenses
+> node tests/licenses.mjs
+
+PASS A01 verified 3 direct entries, bundled notices [ 0, 0, 0, 81, 2, 0 ]
+
+> windbell-solution@1.0.0 starter
+> node tests/starter.mjs
+
+http://127.0.0.1:60712/
+PASS S01 [
+  {
+    action: 'load',
+    expected: { x: 346, scene: 1 },
+    actual: { scene: 1, x: 346 }
+  },
+  {
+    action: 'D until x>=460, Enter',
+    expected: 'x>=460 scene=2',
+    actual: { scene: 2, x: 465 }
+  },
+  {
+    action: 'R',
+    expected: { x: 346, scene: 2 },
+    actual: { scene: 2, x: 346 }
+  }
+]
+
+> windbell-solution@1.0.0 test
+> npm run build && node tests/rules.mjs && node tests/browser.mjs
+
+
+> windbell-solution@1.0.0 build
+> tsc && node server.mjs build
+
+PASS N01-0-number
+PASS N01-1-number
+PASS N01-2-number
+PASS N01-3-number
+PASS N01-4-number
+PASS N01-7-number
+PASS N01--1-number
+PASS N01-2.5-number
+PASS N01-8-number
+PASS N01-3-string
+PASS N01-NaN-number
+PASS N02
+PASS N03
+PASS N04
+PASS N05
+PASS N06-push
+PASS N06
+PASS N07
+PASS N08
+PASS N09
+PASS N10
+PASS N11-195
+PASS N11-196
+PASS N11-205
+PASS N11-206
+PASS N12-269
+PASS N12-270
+PASS N13
+PASS N14
+PASS N12-283
+PASS N15
+PASS N16
+PASS N17
+PASS N18
+PASS N19
+PASS N20
+PASS N21
+http://127.0.0.1:60715/
+Node v22.22.3 Chromium 160.0.8195.19
+B01 1 0 title 100 80
+B02 1 2 fight 100 80
+B03 1 2 pause 100 80
+B04 1 3 fight 100 80
+B05 1 206 fight 96 80
+B06 1 206 fight 100 80
+B07 1 171 fight 100 80
+B08 1 172 fight 100 71
+B09 1 1176 lost 0 80
+B10 1 0 fight 100 80
+B12 1 1010 fight 100 80
+B13 1 1050 fight 100 56
+B14 1 1080 fight 100 32
+B15 1 0 fight 100 80
+C1-cue 1 199 fight 100 80
+C1-parry 1 206 fight 100 80
+C1-kick 1 229 fight 100 63
+C1-burst 1 412 fight 100 22
+C1-end 1 650 clear 100 0
+B16 2 703 lost 0 100
+B17 2 0 fight 100 100
+C2-cue 2 170 fight 100 100
+C2-end 2 706 clear 100 0
+C3-cue 3 152 fight 100 120
+C3-end 3 759 won 100 0
+B11 1 0 fight 100 80
+PASS controlled Chromium
+
+> windbell-solution@1.0.0 live
+> npm run build && node tests/live.mjs
+
+
+> windbell-solution@1.0.0 build
+> tsc && node server.mjs build
+
+http://127.0.0.1:60734/
+Node v22.22.3 Chromium 160.0.8195.19
+live clear 1 653 100 5 1
+live clear 2 709 100 6 2
+live final {
+  screen: 'won',
+  stage: 3,
+  frame: 760,
+  seed: 863669593,
+  p: { x: 466, hp: 100, pose: 'kick', age: 15, wind: 15, iframes: false },
+  e: { x: 592.73, hp: 0, pose: 'down', age: 0, wind: 0, iframes: false },
+  bells: 1,
+  parries: 7,
+  blasts: 2,
+  cooldown: 0,
+  freeze: 0,
+  armor: false,
+  events: [ '招架  +1 铃', '−17' ]
+}
+All checks passed

@@ -1,0 +1,573 @@
+[
+  {
+    "attack": "jab",
+    "interval": 7,
+    "terminal": {
+      "screen": "lost",
+      "stage": 2,
+      "frame": 736,
+      "seed": 3900379806,
+      "p": {
+        "x": 92,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 210,
+        "hp": 78,
+        "pose": "kick",
+        "age": 35,
+        "wind": 35,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−19"
+      ]
+    }
+  },
+  {
+    "attack": "jab",
+    "interval": 9,
+    "terminal": {
+      "screen": "lost",
+      "stage": 2,
+      "frame": 786,
+      "seed": 3900379806,
+      "p": {
+        "x": 146,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 260.51,
+        "hp": 33,
+        "pose": "kick",
+        "age": 35,
+        "wind": 35,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−19"
+      ]
+    }
+  },
+  {
+    "attack": "jab",
+    "interval": 12,
+    "terminal": {
+      "screen": "lost",
+      "stage": 2,
+      "frame": 776,
+      "seed": 3900379806,
+      "p": {
+        "x": 168.2,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 285.51,
+        "hp": 42,
+        "pose": "kick",
+        "age": 35,
+        "wind": 35,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−19"
+      ]
+    }
+  },
+  {
+    "attack": "jab",
+    "interval": 16,
+    "terminal": {
+      "screen": "lost",
+      "stage": 2,
+      "frame": 622,
+      "seed": 3900379806,
+      "p": {
+        "x": 511,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 613,
+        "hp": 43,
+        "pose": "kick",
+        "age": 35,
+        "wind": 35,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−19"
+      ]
+    }
+  },
+  {
+    "attack": "jab",
+    "interval": 20,
+    "terminal": {
+      "screen": "lost",
+      "stage": 3,
+      "frame": 603,
+      "seed": 947614963,
+      "p": {
+        "x": 523.2,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 625.2,
+        "hp": 47,
+        "pose": "kick",
+        "age": 31,
+        "wind": 31,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−21"
+      ]
+    }
+  },
+  {
+    "attack": "jab",
+    "interval": 25,
+    "terminal": {
+      "screen": "lost",
+      "stage": 2,
+      "frame": 789,
+      "seed": 3900379806,
+      "p": {
+        "x": 318.4,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 437.38,
+        "hp": 4,
+        "pose": "kick",
+        "age": 35,
+        "wind": 35,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−19"
+      ]
+    }
+  },
+  {
+    "attack": "jab",
+    "interval": 30,
+    "terminal": {
+      "screen": "lost",
+      "stage": 3,
+      "frame": 567,
+      "seed": 947614963,
+      "p": {
+        "x": 527.92,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 629.92,
+        "hp": 68,
+        "pose": "kick",
+        "age": 31,
+        "wind": 31,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−21"
+      ]
+    }
+  },
+  {
+    "attack": "jab",
+    "interval": 40,
+    "terminal": {
+      "screen": "lost",
+      "stage": 2,
+      "frame": 656,
+      "seed": 3900379806,
+      "p": {
+        "x": 600,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 702,
+        "hp": 52,
+        "pose": "kick",
+        "age": 35,
+        "wind": 35,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −2",
+        "−19"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 7,
+    "terminal": {
+      "screen": "won",
+      "stage": 3,
+      "frame": 687,
+      "seed": 2546658383,
+      "p": {
+        "x": 419.79,
+        "hp": 16,
+        "pose": "kick",
+        "age": 15,
+        "wind": 15,
+        "iframes": false
+      },
+      "e": {
+        "x": 537.79,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": [
+        "−17"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 9,
+    "terminal": {
+      "screen": "lost",
+      "stage": 3,
+      "frame": 690,
+      "seed": 947614963,
+      "p": {
+        "x": 457.99,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 559.99,
+        "hp": 15,
+        "pose": "kick",
+        "age": 31,
+        "wind": 31,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −4",
+        "−21"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 12,
+    "terminal": {
+      "screen": "won",
+      "stage": 3,
+      "frame": 685,
+      "seed": 863669593,
+      "p": {
+        "x": 513.79,
+        "hp": 16,
+        "pose": "kick",
+        "age": 15,
+        "wind": 15,
+        "iframes": false
+      },
+      "e": {
+        "x": 634.38,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": [
+        "−17"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 16,
+    "terminal": {
+      "screen": "lost",
+      "stage": 3,
+      "frame": 683,
+      "seed": 947614963,
+      "p": {
+        "x": 522.39,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 624.39,
+        "hp": 15,
+        "pose": "kick",
+        "age": 31,
+        "wind": 31,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −4",
+        "−21"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 20,
+    "terminal": {
+      "screen": "lost",
+      "stage": 3,
+      "frame": 630,
+      "seed": 863669593,
+      "p": {
+        "x": 601.8,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 703.8,
+        "hp": 36,
+        "pose": "jab",
+        "age": 18,
+        "wind": 18,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": [
+        "−13"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 25,
+    "terminal": {
+      "screen": "lost",
+      "stage": 3,
+      "frame": 699,
+      "seed": 947614963,
+      "p": {
+        "x": 480.98,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 582.98,
+        "hp": 15,
+        "pose": "kick",
+        "age": 31,
+        "wind": 31,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "霸体 −4",
+        "−21"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 30,
+    "terminal": {
+      "screen": "lost",
+      "stage": 3,
+      "frame": 658,
+      "seed": 947614963,
+      "p": {
+        "x": 623.8,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 725.8,
+        "hp": 32,
+        "pose": "kick",
+        "age": 31,
+        "wind": 31,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "−21"
+      ]
+    }
+  },
+  {
+    "attack": "kick",
+    "interval": 40,
+    "terminal": {
+      "screen": "lost",
+      "stage": 2,
+      "frame": 750,
+      "seed": 3900379806,
+      "p": {
+        "x": 671,
+        "hp": 0,
+        "pose": "down",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 773,
+        "hp": 7,
+        "pose": "kick",
+        "age": 35,
+        "wind": 35,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": true,
+      "events": [
+        "−19"
+      ]
+    }
+  }
+]

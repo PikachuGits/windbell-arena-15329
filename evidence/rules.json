@@ -1,0 +1,769 @@
+[
+  {
+    "id": "N01-0-number",
+    "input": {
+      "stock": "0",
+      "type": "number"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N01-1-number",
+    "input": {
+      "stock": "1",
+      "type": "number"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N01-2-number",
+    "input": {
+      "stock": "2",
+      "type": "number"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N01-3-number",
+    "input": {
+      "stock": "3",
+      "type": "number"
+    },
+    "expected": 0,
+    "actual": 0
+  },
+  {
+    "id": "N01-4-number",
+    "input": {
+      "stock": "4",
+      "type": "number"
+    },
+    "expected": 1,
+    "actual": 1
+  },
+  {
+    "id": "N01-7-number",
+    "input": {
+      "stock": "7",
+      "type": "number"
+    },
+    "expected": 4,
+    "actual": 4
+  },
+  {
+    "id": "N01--1-number",
+    "input": {
+      "stock": "-1",
+      "type": "number"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N01-2.5-number",
+    "input": {
+      "stock": "2.5",
+      "type": "number"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N01-8-number",
+    "input": {
+      "stock": "8",
+      "type": "number"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N01-3-string",
+    "input": {
+      "stock": "3",
+      "type": "string"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N01-NaN-number",
+    "input": {
+      "stock": "NaN",
+      "type": "number"
+    },
+    "expected": null,
+    "actual": null
+  },
+  {
+    "id": "N02",
+    "input": "7 - 3 × 2",
+    "expected": [
+      1,
+      1
+    ],
+    "actual": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "N03",
+    "input": {
+      "guards": [
+        199,
+        314,
+        420,
+        531,
+        644,
+        755,
+        867,
+        992
+      ],
+      "hold": 7
+    },
+    "expected": [
+      999,
+      8,
+      7
+    ],
+    "actual": [
+      999,
+      8,
+      7
+    ]
+  },
+  {
+    "id": "N04",
+    "input": "1010 L",
+    "expected": [
+      4,
+      1
+    ],
+    "actual": [
+      4,
+      1
+    ]
+  },
+  {
+    "id": "N05",
+    "input": "1050 L",
+    "expected": [
+      1,
+      2
+    ],
+    "actual": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "N06-push",
+    "input": "1080 enemy x",
+    "expected": 830.21,
+    "actual": 830.21
+  },
+  {
+    "id": "N06",
+    "input": "1090 L",
+    "expected": [
+      1,
+      2,
+      32
+    ],
+    "actual": [
+      1,
+      2,
+      32
+    ]
+  },
+  {
+    "id": "N07",
+    "input": "R after spending",
+    "expected": {
+      "screen": "fight",
+      "stage": 1,
+      "frame": 0,
+      "seed": 15329,
+      "p": {
+        "x": 346,
+        "hp": 100,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 934,
+        "hp": 80,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": []
+    },
+    "actual": {
+      "screen": "fight",
+      "stage": 1,
+      "frame": 0,
+      "seed": 15329,
+      "p": {
+        "x": 346,
+        "hp": 100,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 934,
+        "hp": 80,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": []
+    }
+  },
+  {
+    "id": "N08",
+    "input": "165 J then advance to 171",
+    "expected": [
+      5,
+      80
+    ],
+    "actual": [
+      5,
+      80
+    ]
+  },
+  {
+    "id": "N09",
+    "input": "advance to 172",
+    "expected": [
+      6,
+      71
+    ],
+    "actual": [
+      6,
+      71
+    ]
+  },
+  {
+    "id": "N10",
+    "input": "advance to 190",
+    "expected": 71,
+    "actual": 71
+  },
+  {
+    "id": "N11-195",
+    "input": {
+      "holdAfter": 195,
+      "until": 207
+    },
+    "expected": [
+      96,
+      0
+    ],
+    "actual": [
+      96,
+      0
+    ]
+  },
+  {
+    "id": "N11-196",
+    "input": {
+      "holdAfter": 196,
+      "until": 207
+    },
+    "expected": [
+      100,
+      1
+    ],
+    "actual": [
+      100,
+      1
+    ]
+  },
+  {
+    "id": "N11-205",
+    "input": {
+      "holdAfter": 205,
+      "until": 207
+    },
+    "expected": [
+      100,
+      1
+    ],
+    "actual": [
+      100,
+      1
+    ]
+  },
+  {
+    "id": "N11-206",
+    "input": {
+      "holdAfter": 206,
+      "until": 207
+    },
+    "expected": [
+      83,
+      0
+    ],
+    "actual": [
+      83,
+      0
+    ]
+  },
+  {
+    "id": "N12-269",
+    "input": {
+      "leftUntil": 269,
+      "dodgeAfter": 269,
+      "inspect": 284
+    },
+    "expected": [
+      92,
+      83
+    ],
+    "actual": [
+      92,
+      83
+    ]
+  },
+  {
+    "id": "N12-270",
+    "input": {
+      "leftUntil": 270,
+      "dodgeAfter": 270,
+      "inspect": 284
+    },
+    "expected": [
+      92,
+      100
+    ],
+    "actual": [
+      92,
+      100
+    ]
+  },
+  {
+    "id": "N13",
+    "input": "284 age 13",
+    "expected": true,
+    "actual": true
+  },
+  {
+    "id": "N14",
+    "input": "285 active kick hits on first vulnerable frame",
+    "expected": [
+      false,
+      83
+    ],
+    "actual": [
+      false,
+      83
+    ]
+  },
+  {
+    "id": "N12-283",
+    "input": {
+      "leftUntil": 283,
+      "dodgeAfter": 283,
+      "inspect": 284
+    },
+    "expected": [
+      92,
+      100
+    ],
+    "actual": [
+      92,
+      100
+    ]
+  },
+  {
+    "id": "N15",
+    "input": "0 Shift, 25 Shift",
+    "expected": [
+      "idle",
+      26
+    ],
+    "actual": [
+      "idle",
+      26
+    ]
+  },
+  {
+    "id": "N16",
+    "input": "51 Shift",
+    "expected": [
+      "dodge",
+      51
+    ],
+    "actual": [
+      "dodge",
+      51
+    ]
+  },
+  {
+    "id": "N17",
+    "input": "1176 ticks idle",
+    "expected": [
+      "lost",
+      0
+    ],
+    "actual": [
+      "lost",
+      0
+    ]
+  },
+  {
+    "id": "N18",
+    "input": "Enter after loss",
+    "expected": {
+      "screen": "fight",
+      "stage": 1,
+      "frame": 0,
+      "seed": 15329,
+      "p": {
+        "x": 346,
+        "hp": 100,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 934,
+        "hp": 80,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": []
+    },
+    "actual": {
+      "screen": "fight",
+      "stage": 1,
+      "frame": 0,
+      "seed": 15329,
+      "p": {
+        "x": 346,
+        "hp": 100,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 934,
+        "hp": 80,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": []
+    }
+  },
+  {
+    "id": "N19",
+    "input": "two full runs from seed 15329, tests/routes.mjs",
+    "expected": [
+      {
+        "screen": "clear",
+        "stage": 1,
+        "frame": 650,
+        "seed": 900891587,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "kick",
+          "age": 15,
+          "wind": 15,
+          "iframes": false
+        },
+        "e": {
+          "x": 571.59,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "−17"
+        ]
+      },
+      {
+        "screen": "clear",
+        "stage": 2,
+        "frame": 706,
+        "seed": 3900379806,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "burst",
+          "age": 3,
+          "wind": 3,
+          "iframes": true
+        },
+        "e": {
+          "x": 568.65,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 6,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "震 风",
+          "−24"
+        ]
+      },
+      {
+        "screen": "won",
+        "stage": 3,
+        "frame": 759,
+        "seed": 863669593,
+        "p": {
+          "x": 466,
+          "hp": 100,
+          "pose": "kick",
+          "age": 15,
+          "wind": 15,
+          "iframes": false
+        },
+        "e": {
+          "x": 592.68,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 7,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "−17"
+        ]
+      }
+    ],
+    "actual": [
+      {
+        "screen": "clear",
+        "stage": 1,
+        "frame": 650,
+        "seed": 900891587,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "kick",
+          "age": 15,
+          "wind": 15,
+          "iframes": false
+        },
+        "e": {
+          "x": 571.59,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 2,
+        "parries": 5,
+        "blasts": 1,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "−17"
+        ]
+      },
+      {
+        "screen": "clear",
+        "stage": 2,
+        "frame": 706,
+        "seed": 3900379806,
+        "p": {
+          "x": 442,
+          "hp": 100,
+          "pose": "burst",
+          "age": 3,
+          "wind": 3,
+          "iframes": true
+        },
+        "e": {
+          "x": 568.65,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 0,
+        "parries": 6,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "震 风",
+          "−24"
+        ]
+      },
+      {
+        "screen": "won",
+        "stage": 3,
+        "frame": 759,
+        "seed": 863669593,
+        "p": {
+          "x": 466,
+          "hp": 100,
+          "pose": "kick",
+          "age": 15,
+          "wind": 15,
+          "iframes": false
+        },
+        "e": {
+          "x": 592.68,
+          "hp": 0,
+          "pose": "down",
+          "age": 0,
+          "wind": 0,
+          "iframes": false
+        },
+        "bells": 1,
+        "parries": 7,
+        "blasts": 2,
+        "cooldown": 0,
+        "freeze": 0,
+        "armor": false,
+        "events": [
+          "招架  +1 铃",
+          "−17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "N20",
+    "input": "R from won",
+    "expected": {
+      "screen": "fight",
+      "stage": 1,
+      "frame": 0,
+      "seed": 15329,
+      "p": {
+        "x": 346,
+        "hp": 100,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 934,
+        "hp": 80,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": []
+    },
+    "actual": {
+      "screen": "fight",
+      "stage": 1,
+      "frame": 0,
+      "seed": 15329,
+      "p": {
+        "x": 346,
+        "hp": 100,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "e": {
+        "x": 934,
+        "hp": 80,
+        "pose": "idle",
+        "age": 0,
+        "wind": 0,
+        "iframes": false
+      },
+      "bells": 0,
+      "parries": 0,
+      "blasts": 0,
+      "cooldown": 0,
+      "freeze": 0,
+      "armor": false,
+      "events": []
+    }
+  },
+  {
+    "id": "N21",
+    "input": "D held, tap K every 16 ticks",
+    "expected": "lost",
+    "actual": "lost"
+  }
+]
